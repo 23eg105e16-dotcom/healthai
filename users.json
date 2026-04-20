@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "username": "testuser",
+    "password": "test123",
+    "joined": "12 Apr 2026"
+  },
+  {
+    "id": 2,
+    "username": "abhiram",
+    "password": "abhiram123",
+    "joined": "12 Apr 2026"
+  },
+  {
+    "id": 3,
+    "username": "gangishettyabhiram85@gmail.com",
+    "password": "gangishettyabhiram85@gmail.com",
+    "joined": "12 Apr 2026"
+  },
+  {
+    "id": 4,
+    "username": "Abhiram",
+    "password": "1234",
+    "joined": "12 Apr 2026"
+  },
+  {
+    "id": 5,
+    "username": "gangishettyabhiram",
+    "password": "123456",
+    "joined": "12 Apr 2026"
+  }
+]
